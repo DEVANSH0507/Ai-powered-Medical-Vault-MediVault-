@@ -1,0 +1,27 @@
+# -------- Python Backend --------
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyo
+*.log
+
+# Environment variables
+.env
+
+# -------- Node Frontend --------
+node_modules/
+build/
+dist/
+
+# -------- OS / Editor Files --------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# -------- Test / Coverage --------
+.pytest_cache/
+.coverage
+htmlcov/
